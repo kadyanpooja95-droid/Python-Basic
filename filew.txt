@@ -1,0 +1,6 @@
+wood
+cow
+elephant
+bird
+cat
+dog
